@@ -39,7 +39,7 @@ jobs:
         with:
           ref: v1.16
       - name: Code Coverage Report
-        uses: zgosalvez/github-actions-report-lcov@72cb85c549acad28913c9607dbd04af41bec7980 # v7.2.1
+        uses: zgosalvez/github-actions-report-lcov@2a73236a4b2d358e5a9e98f2bf91029b915bc484 # v7.2.4
         with:
           coverage-files: coverage/lcov.info
           # minimum-coverage: 50
